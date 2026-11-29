@@ -1,6 +1,4 @@
----
-title: NDT Document QA
----
+
 
 # NDT Document Q&A Assistant (RAG with Source Citations)
 
